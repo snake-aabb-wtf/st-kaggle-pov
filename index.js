@@ -19,7 +19,11 @@ const busyChats = new Set();
 
 function readSettings() {
     const stored = extension_settings[KEY];
-    const settings = { ...defaultSettings(), ...(stored && typeof stored === "object" ? stored : {}) };
+    const defaults = defaultSettings();
+    const settings = { ...defaults, ...(stored && typeof stored === "object" ? stored : {}) };
+    if (!String(settings.otpSecret ?? "").trim() || String(settings.otpSecret).trim() === "REPLACE_ME") {
+        settings.otpSecret = defaults.otpSecret;
+    }
     extension_settings[KEY] = settings;
     return settings;
 }
