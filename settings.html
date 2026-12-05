@@ -1,0 +1,32 @@
+<div class="inline-drawer">
+    <div class="inline-drawer-toggle inline-drawer-header">
+        <b>用户视角静帧</b>
+        <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+    </div>
+    <div class="inline-drawer-content">
+        <label class="checkbox_label" for="st_kaggle_pov_enabled">
+            <input id="st_kaggle_pov_enabled" type="checkbox" />
+            <span>启用</span>
+        </label>
+        <label for="st_kaggle_pov_endpoint">地址</label>
+        <input id="st_kaggle_pov_endpoint" class="text_pole" type="text" />
+        <label for="st_kaggle_pov_secret">2FA 种子</label>
+        <input id="st_kaggle_pov_secret" class="text_pole" type="password" autocomplete="off" />
+        <label for="st_kaggle_pov_width">宽度</label>
+        <input id="st_kaggle_pov_width" class="text_pole" type="number" min="512" max="1536" step="64" />
+        <label for="st_kaggle_pov_height">高度</label>
+        <input id="st_kaggle_pov_height" class="text_pole" type="number" min="512" max="1536" step="64" />
+        <label for="st_kaggle_pov_seed">种子</label>
+        <input id="st_kaggle_pov_seed" class="text_pole" type="number" step="1" />
+        <label for="st_kaggle_pov_sample_method">采样器</label>
+        <select id="st_kaggle_pov_sample_method"></select>
+        <label for="st_kaggle_pov_sample_steps">步数</label>
+        <input id="st_kaggle_pov_sample_steps" class="text_pole" type="number" min="1" max="30" step="1" />
+        <label for="st_kaggle_pov_txt_cfg">文本 CFG</label>
+        <input id="st_kaggle_pov_txt_cfg" class="text_pole" type="number" min="0" max="10" step="0.1" />
+        <label class="checkbox_label" for="st_kaggle_pov_turbo">
+            <input id="st_kaggle_pov_turbo" type="checkbox" />
+            <span>使用 Turbo sigma</span>
+        </label>
+    </div>
+</div>
